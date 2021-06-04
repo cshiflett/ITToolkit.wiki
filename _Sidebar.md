@@ -1,3 +1,3 @@
-Governance
-Strategy
-Policy
+* Governance
+* Strategy
+* Policy
